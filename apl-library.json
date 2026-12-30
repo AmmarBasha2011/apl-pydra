@@ -1,0 +1,20 @@
+{
+  "name": "pydra",
+  "package": "pydra",
+  "version": "1.0.0",
+  "title": "مكتبة pydra للغة APL",
+  "description": "مكتبة pydra للغة APL. كلمات عربية للغة APL تلف حزمة pydra.",
+  "entry": "pydra_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pydra"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pydra"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pydra"
+}
